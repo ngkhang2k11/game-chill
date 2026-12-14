@@ -1,0 +1,8 @@
+{
+  "name": "Lạc Bước Rừng Mơ zkozag",
+  "description": "thik thì vào mà chơi",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
